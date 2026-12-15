@@ -1,0 +1,208 @@
+/* Página do barbeiro (usa style.css como base) */
+.pagina-barbeiro {
+    max-width: 900px;
+    margin: 0 auto;
+    color: #ffffff;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.logo-barbeiro {
+    display: block;
+    width: 160px;
+    max-width: 50%;
+    margin: 0 auto;
+}
+
+.pagina-barbeiro h2 {
+    margin: 28px 0 10px;
+    color: #d4af37;
+    text-align: left;
+}
+
+#form-login {
+    max-width: 320px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    color: #d4af37;
+}
+
+.botao {
+    padding: 10px 16px;
+    background: #d4af37;
+    color: #000000;
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-contorno {
+    background: transparent;
+    color: #d4af37;
+}
+
+.botao-perigo {
+    background: transparent;
+    color: #ff7b7b;
+    border-color: #ff7b7b;
+}
+
+.botao:hover:not(:disabled) {
+    filter: brightness(1.2);
+}
+
+.botao:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+.msg {
+    min-height: 1.2em;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.barra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.barra-botoes {
+    display: flex;
+    gap: 8px;
+}
+
+/* Ganhos */
+.cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.cartao {
+    padding: 14px;
+    background: #111111;
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.cartao h3 {
+    margin: 0;
+    color: #d4af37;
+    font-size: 17px;
+}
+
+.cartao .periodo {
+    margin: 2px 0 10px;
+    font-size: 12px;
+    color: #bbbbbb;
+}
+
+.linha-valor {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 0;
+    font-size: 14px;
+    color: #dddddd;
+}
+
+.linha-valor.total {
+    margin-top: 6px;
+    padding-top: 8px;
+    border-top: 1px solid #333333;
+    font-size: 16px;
+    font-weight: bold;
+    color: #d4af37;
+}
+
+/* Agenda */
+.dia-agenda h3 {
+    margin: 20px 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #333333;
+    color: #d4af37;
+    font-size: 16px;
+    text-align: left;
+}
+
+.agendamento {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin-bottom: 8px;
+    padding: 10px 12px;
+    background: #111111;
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.agendamento.passou .ag-hora {
+    color: #888888;
+}
+
+.agendamento.faltou {
+    opacity: 0.6;
+}
+
+.ag-hora {
+    min-width: 56px;
+    color: #d4af37;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.ag-info {
+    flex: 1 1 200px;
+}
+
+.ag-nome {
+    font-weight: 600;
+}
+
+.ag-detalhe {
+    font-size: 13px;
+    color: #bbbbbb;
+}
+
+.ag-detalhe a {
+    color: #25d366;
+}
+
+.ag-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.ag-acoes .botao {
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+.etiqueta {
+    margin-left: 8px;
+    padding: 2px 8px;
+    background: #3a3320;
+    color: #f5c26b;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+.vazio {
+    color: #bbbbbb;
+    text-align: left;
+}

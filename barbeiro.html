@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Well Cortes - Área do barbeiro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="barbeiro.css">
+</head>
+<body class="pagina-barbeiro">
+
+<img class="logo-barbeiro" src="logo.webp" alt="Logo Well Cortes">
+
+<section id="tela-login">
+    <h1>Área do barbeiro</h1>
+    <form id="form-login">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" autocomplete="current-password" required>
+        <button type="submit" class="botao">Entrar</button>
+    </form>
+    <p id="msg-login" class="msg" role="status"></p>
+</section>
+
+<section id="tela-painel" hidden>
+    <div class="barra">
+        <h1>Painel</h1>
+        <div class="barra-botoes">
+            <button type="button" id="atualizar" class="botao botao-contorno">Atualizar</button>
+            <button type="button" id="sair" class="botao botao-contorno">Sair</button>
+        </div>
+    </div>
+    <p id="msg-painel" class="msg" role="status"></p>
+
+    <h2>Ganhos</h2>
+    <div id="ganhos" class="cartoes"></div>
+
+    <h2>Agenda</h2>
+    <div id="agenda"></div>
+</section>
+
+<script src="config.js"></script>
+<script src="barbeiro.js"></script>
+</body>
+</html>

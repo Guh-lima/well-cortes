@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Well Cortes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash">
+    <img src="logo.webp" alt="Logo Well Cortes">
+</div>
+
+<div id="servicos" style="display:none;">
+    <img id="logo-servicos" src="logo.webp" alt="Logo Well Cortes">
+    <h2>Escolha o serviço</h2>
+    <button type="button" class="servico" data-nome="Corte" data-preco="50">Corte - R$&nbsp;50</button>
+    <button type="button" class="servico" data-nome="Corte + barba" data-preco="75">Corte + Barba - R$&nbsp;75</button>
+    <button type="button" class="servico" data-nome="Corte + cavanhaque" data-preco="65">Corte + Cavanhaque - R$&nbsp;65</button>
+    <button type="button" class="servico" data-nome="Corte + progressiva" data-preco="120">Corte + Progressiva - R$&nbsp;120</button>
+    <button type="button" class="servico" data-nome="Corte + luzes" data-preco="100">Corte + Luzes - R$&nbsp;100</button>
+    <button type="button" class="servico" data-nome="Progressiva" data-preco="70">Progressiva - R$&nbsp;70</button>
+    <button type="button" class="servico" data-nome="Barba" data-preco="25">Barba - R$&nbsp;25</button>
+    <button type="button" class="servico" data-nome="Luzes" data-preco="50">Luzes - R$&nbsp;50</button>
+</div>
+
+<div id="cabecalho">
+    <img id="logo-topo" src="logo.webp" alt="Logo Well Cortes">
+    <h1 id="titulo">Bem-vindo ao Well Cortes</h1>
+    <p id="resumo"></p>
+    <button type="button" id="voltar">← Trocar serviço</button>
+</div>
+
+<form id="form-agendamento" style="display:none;">
+
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" placeholder="Seu nome" required>
+
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+
+    <p>Dia</p>
+    <input type="hidden" id="dia">
+    <div id="calendario"></div>
+    <p class="observacao">Atendimento de terça a sábado.</p>
+
+    <p>Horário</p>
+    <p id="aviso-horarios"></p>
+    <div class="horarios">
+        <button type="button" class="hora">09:00</button>
+        <button type="button" class="hora">10:00</button>
+        <button type="button" class="hora">11:00</button>
+        <button type="button" class="hora">12:00</button>
+        <button type="button" class="hora">14:00</button>
+        <button type="button" class="hora">15:00</button>
+        <button type="button" class="hora">16:00</button>
+        <button type="button" class="hora">17:00</button>
+        <button type="button" class="hora">18:00</button>
+        <button type="button" class="hora">19:00</button>
+        <button type="button" class="hora">20:00</button>
+        <button type="button" class="hora">21:00</button>
+    </div>
+
+    <button type="submit">Marcar horário</button>
+</form>
+
+<p id="mensagem"></p>
+<a id="link-whatsapp" href="#" target="_blank" rel="noopener" style="display:none;">Avisar a barbearia pelo WhatsApp</a>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Arquivos do sistema e do editor
+desktop.ini
+Thumbs.db
+.vscode/
+.claude/
+node_modules/
+
+# Senhas e chaves nunca devem subir
+.env
+.env.*
