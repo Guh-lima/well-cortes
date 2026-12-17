@@ -290,7 +290,8 @@ document.getElementById('form-agendamento').addEventListener('submit', async fun
             'Nome: ' + nome + '\n' +
             'Telefone: ' + telefone + '\n' +
             'Serviço: ' + agendamento.servico + ' (R$ ' + agendamento.preco + ')\n' +
-            'Dia: ' + dataFormatada + ' às ' + agendamento.hora;
+            'Dia: ' + dataFormatada + ' às ' + agendamento.hora + '\n' +
+            'Endereço: R. Alessandro Bibiena, 527 - Jardim Jaqueline, São Paulo - SP';
         linkWhatsapp.href = 'https://wa.me/55' + WHATSAPP_BARBEARIA + '?text=' + encodeURIComponent(texto);
         linkWhatsapp.style.display = 'inline-block';
     }
